@@ -1,10 +1,14 @@
-# Meta Series (Facebook, Instagram, WhatsApp, Threads, Oculus, Meta AI)
+# Meta Series (Facebook, Instagram, WhatsApp, Threads, Oculus, Meta AI, Muse)
 payload:
-  # === Meta AI & Llama (大模型与 AI 助手) ===
-  - '+.meta.ai'               # Meta AI 网页端、API 及开发者平台
-  - '+.metaaiusercontent.com' # Meta AI 用户生成内容与媒体资源
-  - '+.metaaivm.com'          # Meta AI 沙盒与后端运行环境
-  - '+.llama.com'             # Llama 官方模型与文档
+  # === Meta AI、Muse & Llama (大模型与 AI 助手) ===
+  - '+.meta.ai'                 # Meta AI 网页端、API 及 Hatch 后端接口
+  - '+.muse.ai'                 # Muse 网页端与客户端主域
+  - '+.metaaivm.com'            # Muse 对话 WebSocket 与云端 VM 沙箱
+  - '+.metaaiusercontent.com'   # 生成内容与对话分享页
+  - '+.llama.com'               # Llama 官方模型与文档
+  - '+.hatch.one'               # Muse 客户端网关
+  - '+.willow606.com'           # Muse 客户端配套网关
+  - '+.ecto1.ai'                # Muse 内部关联域
 
   # === Facebook & Messenger ===
   - '+.facebook.com'
@@ -13,31 +17,31 @@ payload:
   - '+.fb.me'
   - '+.fb.gg'
   - '+.fb.watch'
-  - '+.fbsbx.com'             # 静态资源与附件
-  - '+.m.me'                  # Messenger 短链
-  - '+.messenger.com'         # Messenger 主站
+  - '+.fbsbx.com'               # 静态资源与附件
+  - '+.m.me'                    # Messenger 短链
+  - '+.messenger.com'           # Messenger 主站
 
   # === Instagram & Threads (视觉社交) ===
   - '+.instagram.com'
-  - '+.instagr.am'            # IG 短链
-  - '+.ig.me'                 # IG 短链
-  - '+.cdninstagram.com'      # IG 核心 CDN (图片与视频流)
-  - '+.threads.net'           # Threads 社交主站
-  - '+.threads.com'           # Threads 新主域
+  - '+.instagr.am'              # IG 短链
+  - '+.ig.me'                   # IG 短链
+  - '+.cdninstagram.com'        # IG 核心 CDN (图片与视频流)
+  - '+.threads.net'             # Threads 社交主站
+  - '+.threads.com'             # Threads 新主域
 
   # === WhatsApp (即时通讯) ===
   - '+.whatsapp.com'
-  - '+.whatsapp.net'          # 后端同步与文件传输
-  - '+.wa.me'                 # 拨打/加好友短链
+  - '+.whatsapp.net'            # 后端同步与文件传输
+  - '+.wa.me'                   # 拨打/加好友短链
 
   # === Meta 基础设施与元宇宙 (Oculus) ===
-  - '+.meta.com'              # Meta 官网与鉴权接口 (含 ai/imagine/auth/graph.meta.com)
-  - '+.meta.com.hk'           # 地区后缀
+  - '+.meta.com'                # Meta 官网 (含 ai / imagine / auth / graph 子域)
+  - '+.meta.com.hk'             # 地区后缀
   - '+.oculus.com'
-  - '+.oculuscdn.com'         # VR 设备更新与资源
-  - '+.facebook.org'          # 公益/开发者相关
-  - '+.workplace.com'         # 企业办公版
+  - '+.oculuscdn.com'           # VR 设备更新与资源
+  - '+.facebook.org'            # 公益/开发者相关
+  - '+.workplace.com'           # 企业办公版
 
   # === 核心 CDN 骨干网 (分流必选) ===
-  - '+.fbcdn.net'             # Facebook/IG 全球图片视频分发
-  - '+.tfbnw.net'             # Meta 内部骨干网测试域名
+  - '+.fbcdn.net'               # Facebook/IG 全球图片视频分发
+  - '+.tfbnw.net'               # Meta 内部骨干网测试域名
